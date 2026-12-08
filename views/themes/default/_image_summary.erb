@@ -16,7 +16,7 @@
     <% end %>
     <% if @context.collection.operations.allow_downloads %>
       <ul class="icons downloads">
-        <li><a href="/download/<%= @context.collection_name %>/<%= @context.gallery_name %>/<%= @context.image_name %>" rel="nofollow" title="Download full-size version">⬇️</a></li>
+        <li><a href="/download/<%= @context.collection_name %>/<%= @context.gallery_name %>/<%= image.name %>" rel="nofollow" title="Download full-size version">⬇️</a></li>
       </ul>
     <% end %>
   </footer>
